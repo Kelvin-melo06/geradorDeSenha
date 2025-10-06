@@ -8,6 +8,58 @@
     <script src="js/script.js" defer></script>
 </head>
 <body>
-    
+    <div class="containerGeral">
+
+        <section class="ladoEsquerdo">
+
+            <img src="img/imgLadoEsquerdo.jpg" alt="imagem de um garoto em um lago">
+            <h1>Seja Bem-vindo</h1>
+
+        </section>
+
+
+        <section class="ladoDireitoForm">
+
+            <h1>Crie sua conta</h1>
+            <p>Registre-se para utilizar todas as funcionalidades do sistema</p>
+
+            <form action="#" id="formCadastro" method="post">
+                <label for="iNome">Nome</label>
+                <input type="text" name="nome" id="iNome" placeholder="Digite seu nome" required>
+
+
+                <label for="iEmail">E-mail</label>
+                <input type="email" name="email" id="iEmail" placeholder="Digite seu e-mail" required>
+
+
+                <label for="iSenha">Senha</label>
+                <input type="password" name="senha" id="iSenha" placeholder="Digite sua senha">
+
+
+                <div class="gerarSenha">
+
+                    <p>Quer ajuda para criar uma senha segura? 
+                        <span>
+                            <a href="" id="gerarSenhaLink">Clique aqui.</a>
+                        </span>
+                    </p>
+                    <div id="formGerarSenha" style="display: none;"></div>
+
+                </div>
+
+
+                <label for="iConfirmacaoSenha">Confirme sua senha</label>
+                <input type="password" name="senha" id="iConfirmacaoSenha" placeholder="Confirme sua senha">
+
+
+                <input type="submit" value="Cadastrar" required>
+
+            </form>
+
+        </section>
+
+    </div>
+
 </body>
+
 </html>
